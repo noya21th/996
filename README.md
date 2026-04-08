@@ -15,7 +15,7 @@
 [![VS Code](https://img.shields.io/badge/VS%20Code-1.105+-5c2d91?style=flat-square&logo=visual-studio-code)](https://code.visualstudio.com/)
 [![Cursor](https://img.shields.io/badge/Cursor-支持-00d4aa?style=flat-square)](https://cursor.com)
 
-[English](README.en.md) · [日本語](README.ja.md)
+[English](README.en.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [العربية](README.ar.md) · [Русский](README.ru.md)
 
 </div>
 
